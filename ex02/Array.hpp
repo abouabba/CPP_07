@@ -9,7 +9,6 @@ class Array {
     private:
         T*              array;
         unsigned int    _size;
-
     public:
         Array() : array(NULL), _size(0) {}
         Array(unsigned int n) : _size(n) {
@@ -56,6 +55,5 @@ class Array {
             return (_size);
         }
 };
-
 
 #endif

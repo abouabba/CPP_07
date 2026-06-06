@@ -11,7 +11,6 @@ void swap(T &a, T &b) {
     b = tmp;
 }
 
-
 template <typename T>
 T min(T a, T b) {
     if (a < b)
