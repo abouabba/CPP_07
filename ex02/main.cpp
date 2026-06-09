@@ -5,6 +5,7 @@
 int main(int, char**)
 {
     Array<int> numbers(MAX_VAL);
+    const Array<int> numbers1(MAX_VAL);
     int* mirror = new int[MAX_VAL];
     srand(time(NULL));
     for (int i = 0; i < MAX_VAL; i++)
@@ -12,6 +13,14 @@ int main(int, char**)
         const int value = rand();
         numbers[i] = value;
         mirror[i] = value;
+    }
+    Array<int> oo(numbers1);
+    try{
+
+        std::cout << oo[-1]<< std::endl;
+    }
+    catch(std::exception &e){
+        std::cerr << e.what() << std::endl;
     }
     //SCOPE
     {

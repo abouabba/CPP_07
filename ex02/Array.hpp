@@ -37,10 +37,11 @@ class Array {
                 }
             }
             return (*this);
-        }
+        } 
         ~Array() { delete[] array; }
 
         T& operator[](unsigned int index) {
+
             if (index >= _size)
                 throw std::exception();
             return (array[index]);
